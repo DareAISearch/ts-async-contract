@@ -31,14 +31,14 @@ headers and identical body hashes.
 Not on npm yet — install straight from this GitHub repo. Requires Node.js 24+.
 
 ```bash
-npm install github:DareAISearch/ts-async-contract#v0.1.0
+npm install github:DareAISearch/ts-async-contract#v0.1.1
 ```
 
 or in `package.json`:
 
 ```json
 "dependencies": {
-  "ts-async-contract": "github:DareAISearch/ts-async-contract#v0.1.0"
+  "ts-async-contract": "github:DareAISearch/ts-async-contract#v0.1.1"
 }
 ```
 
